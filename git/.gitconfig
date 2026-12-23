@@ -1,0 +1,24 @@
+[credential "https://github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[user]
+	email = brendan@sonic.net
+	name = Brendan Coen
+[color]
+	ui = auto
+[core]
+	editor = nvim
+[pull]
+	rebase = false
+[push]
+	default = matching
+[commit]
+    verbose = true
+[alias]
+    edit = commit --amend --only
+    ff = merge --ff-only
+[init]
+	defaultBranch = main

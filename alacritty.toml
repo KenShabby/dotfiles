@@ -1,0 +1,21 @@
+[window]
+padding.x = 0
+padding.y = 0
+dimensions.columns = 80
+dimensions.lines = 45
+decorations = "None"
+decorations_theme_variant = "Dark"
+opacity = 0.8
+option_as_alt = "Both"
+startup_mode = "Fullscreen"
+
+[font]
+normal.family = "MesloLGM Nerd Font Mono"
+#normal.family = "Inconsolata Nerd Font Mono"
+size = 14
+
+[selection]
+save_to_clipboard = true
+
+[mouse]
+hide_when_typing = true
